@@ -1,0 +1,67 @@
+:root {
+  --brand: #d32f2f;
+  --brand-600: #c62828;
+  --brand-50: #fde7e7;
+  --bg: #fff8e1;
+}
+html,
+body {
+  height: 100%;
+}
+body {
+  background: var(--bg);
+  padding-top: 72px;
+}
+.navbar.bg-brand {
+  background: var(--brand) !important;
+}
+.text-brand {
+  color: var(--brand) !important;
+}
+.bg-brand-soft {
+  background: var(--brand-50);
+  color: var(--brand-600);
+}
+.btn-brand {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: #fff;
+}
+.btn-brand:hover {
+  background: var(--brand-600);
+  border-color: var(--brand-600);
+  color: #fff;
+}
+.btn-brand-ghost {
+  background: transparent;
+  border: 1px solid var(--brand);
+  color: var(--brand);
+}
+.btn-brand-ghost:hover {
+  background: var(--brand);
+  color: #fff;
+}
+.product-card img {
+  height: 160px;
+  object-fit: cover;
+}
+.card-elevated {
+  border: 0;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  border-radius: 16px;
+}
+.table-brand thead {
+  background: var(--brand-50);
+}
+.footer {
+  background: #fff;
+  border-top: 1px solid #eee;
+}
+.form-control:focus {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 0.2rem rgba(211, 47, 47, 0.15);
+}
+.alert-info {
+  border: 0;
+  background: #e8f4ff;
+}
